@@ -51,6 +51,8 @@ Wiki: https://www.reddit.com/r/FFAVR/wiki/ffaio
 Resource Platform Availability: Windows, Mac, Linux, Android.
 
 All resources for FFA are located on their Wiki.
+***
+
 
 GROUP #2 - VRP (VRPIRATES)
 
