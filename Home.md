@@ -1,16 +1,16 @@
-PLANNING TO BUY A HEADSET?
+_PLANNING TO BUY A HEADSET?_
 
-Meta has a referral system where if you accept a referral on your account before logging into a Quest, you can earn $30 in Oculus store credit for games when you set up the headset.
+_Meta has a referral system where if you accept a referral on your account before logging into a Quest, you can earn 0 in Oculus store credit for games when you set up the headset._
 
-This also grants the referrer $30 in store credit. And if you use the link below, you can support the piracy community by funding new games to be bought with store credit and cracked for other people without the need for community donation!
+_This also grants the referrer 0 in store credit. And if you use the link below, you can support the piracy community by funding new games to be bought with store credit and cracked for other people without the need for community donation!_
 
-https://www.oculus.com/referrals/link/w.ww.282286/
+_https://www.oculus.com/referrals/link/w.ww.282286/_
 
-Ensure that:
+_Ensure that:_
 
-You accept a referral BEFORE logging into a headset.
+_You accept a referral BEFORE logging into a headset._
 
-The headset is NEW. Doesn't matter which retailer you purchased it from, but it cannot be refurbished/used.
+_The headset is NEW. Doesn't matter which retailer you purchased it from, but it cannot be refurbished/used._
 
 Pas 1: YOU WILL NEED:
 
