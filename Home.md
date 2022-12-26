@@ -46,13 +46,6 @@ GROUP #1 - FFA (FREE FOR ALL)
 
 FFA has shut down as of 27th November 2022. Please use VRP instead.
 
-Wiki: https://www.reddit.com/r/FFAVR/wiki/ffaio
-
-Resource Platform Availability: Windows, Mac, Linux, Android.
-
-All resources for FFA are located on their Wiki.
-***
-
 
 GROUP #2 - VRP (VRPIRATES)
 
