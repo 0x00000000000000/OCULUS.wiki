@@ -12,7 +12,9 @@ _You accept a referral BEFORE logging into a headset._
 
 _The headset is NEW. Doesn't matter which retailer you purchased it from, but it cannot be refurbished/used._
 
-Pas 1: YOU WILL NEED:
+
+
+**Pas 1: YOU WILL NEED:**
 
 [Oculus ADB Drivers](https://developer.oculus.com/downloads/package/oculus-adb-drivers/) - Installation instructions are on this website alongside the download (NOT REQUIRED FOR MAC AND LINUX)
 
@@ -64,7 +66,7 @@ Wiki: https://wiki.vrpirates.club/en/home
 
 
 
-HOW-TO (VRPE)
+**Pas 2: HOW-TO (VRPE):**
 
 Step 1: Go to [this page](https://wiki.vrpirates.club/en/Howto/VRP-Essentials)
 
@@ -73,5 +75,3 @@ Step 2: Click on the VRPE download link
 Step 3: Run the installer. READ EVERYTHING IT TELLS YOU AND PICK WHAT APPLIES TO YOU.
 
 Afterwards you should have multiple shortcuts on your desktop for the aforementioned software they provide.
-
-RESILIO SYNC (VRP)
